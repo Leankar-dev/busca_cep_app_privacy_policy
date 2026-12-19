@@ -1,19 +1,19 @@
-# Politica de Privacidade - BuscaCep
+# Política de Privacidade - BuscaCep
 
 ## Idiomas / Languages / Idiomas
 
-- [Portugues (PT-BR)](#portugues)
+- [Português (PT-BR)](#portugues)
 - [English](#english)
-- [Espanol](#espanol)
+- [Español](#espanol)
 
 ---
 
 <a name="portugues"></a>
-# Portugues (PT-BR)
+# Português (PT-BR)
 
-# Politica de Privacidade - BuscaCep
+# Política de Privacidade - BuscaCep
 
-**Ultima atualizacao:** 19 de dezembro de 2026
+**Última atualização:** 19 de dezembro de 2026
 
 **Desenvolvedor:** leankar.dev
 **Contato:** [www.leankar.dev](https://www.leankar.dev)
@@ -23,76 +23,76 @@
 
 ---
 
-## 1. Introducao
+## 1. Introdução
 
-Esta Politica de Privacidade descreve como o aplicativo **BuscaCep** ("nos", "nosso" ou "Aplicativo") coleta, utiliza, armazena e protege as informacoes dos usuarios ("voce" ou "usuario"). Nosso compromisso e com a transparencia e a protecao da sua privacidade.
+Esta Política de Privacidade descreve como o aplicativo **BuscaCep** ("nós", "nosso" ou "Aplicativo") coleta, utiliza, armazena e protege as informações dos usuários ("você" ou "usuário"). Nosso compromisso é com a transparência e a proteção da sua privacidade.
 
-Ao utilizar o BuscaCep, voce concorda com as praticas descritas nesta politica. Caso nao concorde com os termos aqui apresentados, recomendamos que nao utilize o Aplicativo.
+Ao utilizar o BuscaCep, você concorda com as práticas descritas nesta política. Caso não concorde com os termos aqui apresentados, recomendamos que não utilize o Aplicativo.
 
 ---
 
-## 2. Informacoes que Coletamos
+## 2. Informações que Coletamos
 
 ### 2.1 Dados Pessoais
 
-O BuscaCep **NAO coleta, armazena ou processa dados pessoais** de nenhuma natureza, incluindo, mas nao se limitando a:
+O BuscaCep **NÃO coleta, armazena ou processa dados pessoais** de nenhuma natureza, incluindo, mas não se limitando a:
 
 - Nome, e-mail ou telefone
-- Documentos de identificacao (CPF, RG, etc.)
-- Dados de localizacao (GPS)
-- Dados biometricos
-- Informacoes de contatos do dispositivo
-- Fotos, videos ou arquivos do dispositivo
-- Identificadores unicos de publicidade
+- Documentos de identificação (CPF, RG, etc.)
+- Dados de localização (GPS)
+- Dados biométricos
+- Informações de contatos do dispositivo
+- Fotos, vídeos ou arquivos do dispositivo
+- Identificadores únicos de publicidade
 
 ### 2.2 Dados de Uso
 
-O Aplicativo **NAO coleta dados de uso**, tais como:
+O Aplicativo **NÃO coleta dados de uso**, tais como:
 
-- Historico de buscas realizadas
-- Frequencia de uso do aplicativo
-- Tempo de permanencia em telas
-- Eventos de interacao (cliques, toques, navegacao)
-- Dados de sessao
+- Histórico de buscas realizadas
+- Frequência de uso do aplicativo
+- Tempo de permanência em telas
+- Eventos de interação (cliques, toques, navegação)
+- Dados de sessão
 
 ### 2.3 Dados Transmitidos a Terceiros
 
-Durante o funcionamento normal do Aplicativo, os seguintes dados sao transmitidos **exclusivamente** para a API publica ViaCEP (`https://viacep.com.br/ws`):
+Durante o funcionamento normal do Aplicativo, os seguintes dados são transmitidos **exclusivamente** para a API pública ViaCEP (`https://viacep.com.br/ws`):
 
 | Tipo de Busca | Dados Transmitidos | Finalidade |
 |---|---|---|
-| Busca por CEP | Numero do CEP (8 digitos) | Consultar o endereco correspondente |
-| Busca por Endereco | UF, cidade e logradouro | Consultar CEPs correspondentes |
+| Busca por CEP | Número do CEP (8 dígitos) | Consultar o endereço correspondente |
+| Busca por Endereço | UF, cidade e logradouro | Consultar CEPs correspondentes |
 
-**Importante:** Esses dados (CEPs e enderecos) sao informacoes de natureza publica e **nao constituem dados pessoais**. A transmissao e feita exclusivamente via protocolo **HTTPS** (criptografado).
+**Importante:** Esses dados (CEPs e endereços) são informações de natureza pública e **não constituem dados pessoais**. A transmissão é feita exclusivamente via protocolo **HTTPS** (criptografado).
 
 ### 2.4 Dados Coletados Automaticamente
 
-O Aplicativo **NAO coleta automaticamente** nenhum tipo de dado, incluindo:
+O Aplicativo **NÃO coleta automaticamente** nenhum tipo de dado, incluindo:
 
-- Endereco IP (nao registrado pelo app; pode ser registrado pelo servidor da API ViaCEP conforme politica propria)
+- Endereço IP (não registrado pelo app; pode ser registrado pelo servidor da API ViaCEP conforme política própria)
 - Tipo de dispositivo ou sistema operacional
 - Identificadores de dispositivo (IMEI, Android ID, etc.)
 - Dados de cookies ou tecnologias de rastreamento
-- Dados de diagnostico ou crash reports
+- Dados de diagnóstico ou crash reports
 
 ---
 
-## 3. Como Utilizamos as Informacoes
+## 3. Como Utilizamos as Informações
 
-O BuscaCep utiliza as informacoes digitadas pelo usuario **unicamente** para:
+O BuscaCep utiliza as informações digitadas pelo usuário **unicamente** para:
 
-- **Consultar enderecos**: Enviar o CEP ou endereco a API ViaCEP e exibir o resultado na tela
-- **Exibir resultados**: Apresentar os dados de endereco retornados pela API ao usuario
+- **Consultar endereços**: Enviar o CEP ou endereço à API ViaCEP e exibir o resultado na tela
+- **Exibir resultados**: Apresentar os dados de endereço retornados pela API ao usuário
 
-**Nao utilizamos informacoes para:**
+**Não utilizamos informações para:**
 
-- Criar perfis de usuario
+- Criar perfis de usuário
 - Realizar publicidade direcionada
-- Enviar notificacoes push ou e-mails
+- Enviar notificações push ou e-mails
 - Analisar comportamento de uso
 - Comercializar ou compartilhar dados com terceiros
-- Treinar modelos de inteligencia artificial
+- Treinar modelos de inteligência artificial
 
 ---
 
@@ -100,197 +100,197 @@ O BuscaCep utiliza as informacoes digitadas pelo usuario **unicamente** para:
 
 ### 4.1 Armazenamento Local
 
-O BuscaCep **NAO armazena dados localmente** no dispositivo do usuario. Nao utilizamos:
+O BuscaCep **NÃO armazena dados localmente** no dispositivo do usuário. Não utilizamos:
 
 - Banco de dados local (SQLite, Hive, Isar, etc.)
 - SharedPreferences ou armazenamento chave-valor
 - Cache em disco
 - Arquivos no sistema de arquivos do dispositivo
 
-### 4.2 Dados em Memoria
+### 4.2 Dados em Memória
 
-Os dados de busca e resultados sao mantidos **exclusivamente na memoria RAM** durante o uso ativo do Aplicativo. Ao fechar o app ou limpar os campos, **todos os dados sao descartados imediata e permanentemente**. Trocar de aba de busca mantem, somente em memoria, o que foi digitado.
+Os dados de busca e resultados são mantidos **exclusivamente na memória RAM** durante o uso ativo do Aplicativo. Ao fechar o app ou limpar os campos, **todos os dados são descartados imediata e permanentemente**. Trocar de aba de busca mantém, somente em memória, o que foi digitado.
 
 ### 4.3 Armazenamento em Servidores
 
-O BuscaCep **NAO possui servidores proprios** e **NAO armazena dados em nuvem**. Nao utilizamos:
+O BuscaCep **NÃO possui servidores próprios** e **NÃO armazena dados em nuvem**. Não utilizamos:
 
-- Firebase, AWS, Azure ou qualquer servico de nuvem
+- Firebase, AWS, Azure ou qualquer serviço de nuvem
 - Bancos de dados remotos
-- Servicos de armazenamento de arquivos
+- Serviços de armazenamento de arquivos
 
 ---
 
 ## 5. Compartilhamento de Dados com Terceiros
 
-### 5.1 Servicos de Terceiros Utilizados
+### 5.1 Serviços de Terceiros Utilizados
 
-O Aplicativo utiliza **um unico servico externo**:
+O Aplicativo utiliza **um único serviço externo**:
 
-| Servico | Provedor | Finalidade | Dados Compartilhados |
+| Serviço | Provedor | Finalidade | Dados Compartilhados |
 |---|---|---|---|
-| API ViaCEP | viacep.com.br | Consulta de CEPs brasileiros | CEP ou endereco digitado |
+| API ViaCEP | viacep.com.br | Consulta de CEPs brasileiros | CEP ou endereço digitado |
 
-A API ViaCEP e um servico **publico e gratuito** para consulta de codigos postais. O BuscaCep e um aplicativo independente, sem vinculo com os Correios, o IBGE ou qualquer entidade governamental. Recomendamos que o usuario consulte a politica de privacidade do ViaCEP em [https://viacep.com.br](https://viacep.com.br) para informacoes sobre como eles tratam os dados recebidos.
+A API ViaCEP é um serviço **público e gratuito** para consulta de códigos postais. O BuscaCep é um aplicativo independente, sem vínculo com os Correios, o IBGE ou qualquer entidade governamental. Recomendamos que o usuário consulte a política de privacidade do ViaCEP em [https://viacep.com.br](https://viacep.com.br) para informações sobre como eles tratam os dados recebidos.
 
-### 5.2 Nao Compartilhamos Dados Com
+### 5.2 Não Compartilhamos Dados Com
 
 - Redes de publicidade (Google Ads, Facebook Ads, etc.)
 - Plataformas de analytics (Google Analytics, Firebase Analytics, etc.)
-- Servicos de rastreamento ou remarketing
+- Serviços de rastreamento ou remarketing
 - Redes sociais
 - Corretores de dados (data brokers)
 - Quaisquer outros terceiros
 
 ---
 
-## 6. Permissoes do Dispositivo
+## 6. Permissões do Dispositivo
 
-### 6.1 Permissoes Solicitadas
+### 6.1 Permissões Solicitadas
 
-O BuscaCep solicita **apenas a seguinte permissao**:
+O BuscaCep solicita **apenas a seguinte permissão**:
 
-| Permissao | Finalidade | Obrigatoria |
+| Permissão | Finalidade | Obrigatória |
 |---|---|---|
-| `INTERNET` | Realizar consultas a API ViaCEP | Sim |
+| `INTERNET` | Realizar consultas à API ViaCEP | Sim |
 
-### 6.2 Permissoes NAO Solicitadas
+### 6.2 Permissões NÃO Solicitadas
 
-O Aplicativo **NAO solicita e NAO acessa**:
+O Aplicativo **NÃO solicita e NÃO acessa**:
 
-- Localizacao (GPS/rede)
-- Camera
+- Localização (GPS/rede)
+- Câmera
 - Microfone
 - Contatos
 - Armazenamento externo (fotos, arquivos)
 - Telefone (chamadas, IMEI)
 - SMS
-- Calendario
+- Calendário
 - Sensores corporais
 - Bluetooth
 
 ---
 
-## 7. Seguranca dos Dados
+## 7. Segurança dos Dados
 
-Adotamos as seguintes medidas para proteger as informacoes transmitidas:
+Adotamos as seguintes medidas para proteger as informações transmitidas:
 
-- **Criptografia em transito:** Todas as comunicacoes com a API ViaCEP sao realizadas via **HTTPS/TLS**, garantindo criptografia ponta-a-ponta dos dados transmitidos
-- **Nenhum armazenamento persistente:** Como nao armazenamos dados, nao ha risco de vazamento de informacoes armazenadas
-- **Codigo minimalista:** O app utiliza apenas as dependencias estritamente necessarias para seu funcionamento, reduzindo a superficie de ataque
-- **Sem autenticacao:** Como nao ha sistema de login, nao ha credenciais que possam ser comprometidas
+- **Criptografia em trânsito:** Todas as comunicações com a API ViaCEP são realizadas via **HTTPS/TLS**, garantindo criptografia ponta-a-ponta dos dados transmitidos
+- **Nenhum armazenamento persistente:** Como não armazenamos dados, não há risco de vazamento de informações armazenadas
+- **Código minimalista:** O app utiliza apenas as dependências estritamente necessárias para seu funcionamento, reduzindo a superfície de ataque
+- **Sem autenticação:** Como não há sistema de login, não há credenciais que possam ser comprometidas
 
 ---
 
-## 8. Privacidade de Criancas
+## 8. Privacidade de Crianças
 
-O BuscaCep **NAO e direcionado a criancas menores de 13 anos** e nao coleta intencionalmente informacoes de criancas. Como o Aplicativo nao coleta dados pessoais de nenhum usuario, nao ha risco de coleta inadvertida de dados de menores.
+O BuscaCep **NÃO é direcionado a crianças menores de 13 anos** e não coleta intencionalmente informações de crianças. Como o Aplicativo não coleta dados pessoais de nenhum usuário, não há risco de coleta inadvertida de dados de menores.
 
-O Aplicativo esta em conformidade com:
+O Aplicativo está em conformidade com:
 - **COPPA** (Children's Online Privacy Protection Act)
-- **Artigo 14 da LGPD** (protecao de dados de criancas e adolescentes)
+- **Artigo 14 da LGPD** (proteção de dados de crianças e adolescentes)
 
 ---
 
 ## 9. Seus Direitos
 
-Mesmo que o BuscaCep nao colete dados pessoais, reconhecemos seus direitos conforme a legislacao aplicavel:
+Mesmo que o BuscaCep não colete dados pessoais, reconhecemos seus direitos conforme a legislação aplicável:
 
-### 9.1 Sob a LGPD (Lei Geral de Protecao de Dados - Brasil)
+### 9.1 Sob a LGPD (Lei Geral de Proteção de Dados - Brasil)
 
-- **Direito de confirmacao e acesso:** Voce tem o direito de confirmar que nao tratamos seus dados pessoais
-- **Direito de eliminacao:** Nao ha dados a eliminar, pois nenhum dado e armazenado
-- **Direito de informacao:** Esta politica detalha todas as praticas de tratamento de dados
+- **Direito de confirmação e acesso:** Você tem o direito de confirmar que não tratamos seus dados pessoais
+- **Direito de eliminação:** Não há dados a eliminar, pois nenhum dado é armazenado
+- **Direito de informação:** Esta política detalha todas as práticas de tratamento de dados
 
-### 9.2 Sob o GDPR (Regulamento Geral de Protecao de Dados - UE)
+### 9.2 Sob o GDPR (Regulamento Geral de Proteção de Dados - UE)
 
-- **Direito de acesso:** Nenhum dado pessoal e processado
-- **Direito ao esquecimento:** Nao aplicavel, pois nenhum dado e retido
-- **Direito a portabilidade:** Nao aplicavel
+- **Direito de acesso:** Nenhum dado pessoal é processado
+- **Direito ao esquecimento:** Não aplicável, pois nenhum dado é retido
+- **Direito à portabilidade:** Não aplicável
 
 ### 9.3 Sob o CCPA (California Consumer Privacy Act - EUA)
 
-- **Direito de saber:** Esta politica informa que nenhum dado pessoal e coletado
-- **Direito de exclusao:** Nao aplicavel
-- **Direito de nao venda:** Nenhum dado e vendido a terceiros
+- **Direito de saber:** Esta política informa que nenhum dado pessoal é coletado
+- **Direito de exclusão:** Não aplicável
+- **Direito de não venda:** Nenhum dado é vendido a terceiros
 
 ---
 
-## 10. Retencao e Exclusao de Dados
+## 10. Retenção e Exclusão de Dados
 
 | Aspecto | Detalhe |
 |---|---|
-| **Periodo de retencao** | Zero. Dados existem apenas em memoria durante o uso |
-| **Exclusao automatica** | Ao fechar o app, todos os dados sao descartados |
-| **Exclusao manual** | Ao limpar os campos, os dados sao descartados |
-| **Desinstalacao** | Ao desinstalar o app, nenhum residuo de dados permanece no dispositivo |
+| **Período de retenção** | Zero. Dados existem apenas em memória durante o uso |
+| **Exclusão automática** | Ao fechar o app, todos os dados são descartados |
+| **Exclusão manual** | Ao limpar os campos, os dados são descartados |
+| **Desinstalação** | Ao desinstalar o app, nenhum resíduo de dados permanece no dispositivo |
 
 ---
 
 ## 11. Links Externos
 
-O Aplicativo contem um link para o site do desenvolvedor ([www.leankar.dev](https://www.leankar.dev)). Ao clicar neste link, voce sera redirecionado para um site externo que possui sua propria politica de privacidade. Nao nos responsabilizamos pelas praticas de privacidade de sites externos.
+O Aplicativo contém links para o site do desenvolvedor ([www.leankar.dev](https://www.leankar.dev)) e para o site da API ViaCEP ([viacep.com.br](https://viacep.com.br)). Ao clicar em um deles, você será redirecionado para um site externo que possui sua própria política de privacidade. Não nos responsabilizamos pelas práticas de privacidade de sites externos.
 
 ---
 
-## 12. Alteracoes nesta Politica de Privacidade
+## 12. Alterações nesta Política de Privacidade
 
-Podemos atualizar esta Politica de Privacidade periodicamente. Quando fizermos alteracoes significativas:
+Podemos atualizar esta Política de Privacidade periodicamente. Quando fizermos alterações significativas:
 
-- A data de "Ultima atualizacao" no topo deste documento sera modificada
-- As alteracoes entram em vigor imediatamente apos a publicacao
-- Recomendamos que voce revise esta politica periodicamente
+- A data de "Última atualização" no topo deste documento será modificada
+- As alterações entram em vigor imediatamente após a publicação
+- Recomendamos que você revise esta política periodicamente
 
-O uso continuado do Aplicativo apos quaisquer alteracoes constitui sua aceitacao da politica revisada.
+O uso continuado do Aplicativo após quaisquer alterações constitui sua aceitação da política revisada.
 
 ---
 
 ## 13. Conformidade com Google Play
 
-Esta politica foi elaborada em conformidade com as exigencias do **Google Play** para publicacao de aplicativos, incluindo:
+Esta política foi elaborada em conformidade com as exigências do **Google Play** para publicação de aplicativos, incluindo:
 
-- **Declaracao de Seguranca de Dados (Data Safety Section):** O BuscaCep declara que nao coleta nem compartilha dados de usuario
-- **Politica de Dados do Usuario:** Cumprimos integralmente a politica de dados do usuario do Google Play
-- **Transparencia:** Todas as praticas de tratamento de dados estao claramente descritas neste documento
-- **Criptografia:** Os dados em transito sao criptografados via HTTPS
+- **Declaração de Segurança de Dados (Data Safety Section):** O BuscaCep declara que não coleta nem compartilha dados de usuário
+- **Política de Dados do Usuário:** Cumprimos integralmente a política de dados do usuário do Google Play
+- **Transparência:** Todas as práticas de tratamento de dados estão claramente descritas neste documento
+- **Criptografia:** Os dados em trânsito são criptografados via HTTPS
 
-### Resumo para a secao Data Safety do Google Play
+### Resumo para a seção Data Safety do Google Play
 
 | Pergunta Google Play | Resposta |
 |---|---|
-| O app coleta dados do usuario? | Nao |
-| O app compartilha dados com terceiros? | Nao |
-| Os dados sao criptografados em transito? | Sim (HTTPS) |
-| O usuario pode solicitar exclusao de dados? | Nao aplicavel (nenhum dado armazenado) |
-| O app segue a Politica de Familias do Google Play? | Sim |
+| O app coleta dados do usuário? | Não |
+| O app compartilha dados com terceiros? | Não |
+| Os dados são criptografados em trânsito? | Sim (HTTPS) |
+| O usuário pode solicitar exclusão de dados? | Não aplicável (nenhum dado armazenado) |
+| O app segue a Política de Famílias do Google Play? | Sim |
 
 ---
 
 ## 14. Conformidade Legal
 
-O BuscaCep esta em conformidade com as seguintes legislacoes e regulamentacoes:
+O BuscaCep está em conformidade com as seguintes legislações e regulamentações:
 
-- **LGPD** - Lei Geral de Protecao de Dados (Lei n. 13.709/2018 - Brasil)
+- **LGPD** - Lei Geral de Proteção de Dados (Lei n. 13.709/2018 - Brasil)
 - **GDPR** - General Data Protection Regulation (Regulamento UE 2016/679)
 - **CCPA** - California Consumer Privacy Act (EUA)
 - **COPPA** - Children's Online Privacy Protection Act (EUA)
 - **Marco Civil da Internet** (Lei n. 12.965/2014 - Brasil)
-- **Politicas do Google Play** para desenvolvedores
+- **Políticas do Google Play** para desenvolvedores
 
 ---
 
 ## 15. Contato
 
-Se voce tiver duvidas, preocupacoes ou solicitacoes relacionadas a esta Politica de Privacidade, entre em contato conosco:
+Se você tiver dúvidas, preocupações ou solicitações relacionadas a esta Política de Privacidade, entre em contato conosco:
 
 - **Site:** [www.leankar.dev](https://www.leankar.dev)
 - **Desenvolvedor:** leankar.dev
 
-Responderemos a sua solicitacao no menor prazo possivel.
+Responderemos a sua solicitação no menor prazo possível.
 
 ---
 
-*Esta Politica de Privacidade se aplica exclusivamente ao aplicativo BuscaCep e nao se estende a outros aplicativos, sites ou servicos que possam ser acessados a partir deste.*
+*Esta Política de Privacidade se aplica exclusivamente ao aplicativo BuscaCep e não se estende a outros aplicativos, sites ou serviços que possam ser acessados a partir deste.*
 
 ---
 ---
@@ -516,7 +516,7 @@ Even though BuscaCep does not collect personal data, we recognize your rights un
 
 ## 11. External Links
 
-The Application contains a link to the developer's website ([www.leankar.dev](https://www.leankar.dev)). By clicking this link, you will be redirected to an external website that has its own privacy policy. We are not responsible for the privacy practices of external websites.
+The Application contains links to the developer's website ([www.leankar.dev](https://www.leankar.dev)) and to the ViaCEP API website ([viacep.com.br](https://viacep.com.br)). By clicking either of them, you will be redirected to an external website that has its own privacy policy. We are not responsible for the privacy practices of external websites.
 
 ---
 
@@ -557,7 +557,7 @@ This policy was prepared in compliance with **Google Play** requirements for app
 
 BuscaCep complies with the following laws and regulations:
 
-- **LGPD** - Lei Geral de Protecao de Dados (Law No. 13,709/2018 - Brazil)
+- **LGPD** - Lei Geral de Proteção de Dados (Law No. 13,709/2018 - Brazil)
 - **GDPR** - General Data Protection Regulation (EU Regulation 2016/679)
 - **CCPA** - California Consumer Privacy Act (USA)
 - **COPPA** - Children's Online Privacy Protection Act (USA)
@@ -583,87 +583,87 @@ We will respond to your request as soon as possible.
 ---
 
 <a name="espanol"></a>
-# Espanol
+# Español
 
-# Politica de Privacidad - BuscaCep
+# Política de Privacidad - BuscaCep
 
-**Ultima actualizacion:** 19 de diciembre de 2026
+**Última actualización:** 19 de diciembre de 2026
 
 **Desarrollador:** leankar.dev
 **Contacto:** [www.leankar.dev](https://www.leankar.dev)
-**Aplicacion:** BuscaCep
+**Aplicación:** BuscaCep
 **Paquete:** dev.leankar.buscaceplas
 **Versión:** 0.6.0
 
 ---
 
-## 1. Introduccion
+## 1. Introducción
 
-Esta Politica de Privacidad describe como la aplicacion **BuscaCep** ("nosotros", "nuestro" o "Aplicacion") recopila, utiliza, almacena y protege la informacion de los usuarios ("usted" o "usuario"). Nuestro compromiso es con la transparencia y la proteccion de su privacidad.
+Esta Política de Privacidad describe cómo la aplicación **BuscaCep** ("nosotros", "nuestro" o "Aplicación") recopila, utiliza, almacena y protege la información de los usuarios ("usted" o "usuario"). Nuestro compromiso es con la transparencia y la protección de su privacidad.
 
-Al utilizar BuscaCep, usted acepta las practicas descritas en esta politica. Si no esta de acuerdo con los terminos aqui presentados, le recomendamos que no utilice la Aplicacion.
+Al utilizar BuscaCep, usted acepta las prácticas descritas en esta política. Si no está de acuerdo con los términos aquí presentados, le recomendamos que no utilice la Aplicación.
 
 ---
 
-## 2. Informacion que Recopilamos
+## 2. Información que Recopilamos
 
 ### 2.1 Datos Personales
 
-BuscaCep **NO recopila, almacena ni procesa datos personales** de ninguna naturaleza, incluyendo, pero no limitandose a:
+BuscaCep **NO recopila, almacena ni procesa datos personales** de ninguna naturaleza, incluyendo, pero no limitándose a:
 
-- Nombre, correo electronico o telefono
-- Documentos de identificacion (numero de seguro social, DNI, etc.)
-- Datos de ubicacion (GPS)
-- Datos biometricos
-- Informacion de contactos del dispositivo
+- Nombre, correo electrónico o teléfono
+- Documentos de identificación (número de seguro social, DNI, etc.)
+- Datos de ubicación (GPS)
+- Datos biométricos
+- Información de contactos del dispositivo
 - Fotos, videos o archivos del dispositivo
-- Identificadores unicos de publicidad
+- Identificadores únicos de publicidad
 
 ### 2.2 Datos de Uso
 
-La Aplicacion **NO recopila datos de uso**, tales como:
+La Aplicación **NO recopila datos de uso**, tales como:
 
-- Historial de busquedas realizadas
-- Frecuencia de uso de la aplicacion
+- Historial de búsquedas realizadas
+- Frecuencia de uso de la aplicación
 - Tiempo de permanencia en pantallas
-- Eventos de interaccion (clics, toques, navegacion)
-- Datos de sesion
+- Eventos de interacción (clics, toques, navegación)
+- Datos de sesión
 
 ### 2.3 Datos Transmitidos a Terceros
 
-Durante el funcionamiento normal de la Aplicacion, los siguientes datos se transmiten **exclusivamente** a la API publica ViaCEP (`https://viacep.com.br/ws`):
+Durante el funcionamiento normal de la Aplicación, los siguientes datos se transmiten **exclusivamente** a la API pública ViaCEP (`https://viacep.com.br/ws`):
 
-| Tipo de Busqueda | Datos Transmitidos | Finalidad |
+| Tipo de Búsqueda | Datos Transmitidos | Finalidad |
 |---|---|---|
-| Busqueda por CEP | Numero del CEP (8 digitos) | Consultar la direccion correspondiente |
-| Busqueda por Direccion | Estado (UF), ciudad y calle | Consultar codigos postales correspondientes |
+| Búsqueda por CEP | Número del CEP (8 dígitos) | Consultar la dirección correspondiente |
+| Búsqueda por Dirección | Estado (UF), ciudad y calle | Consultar códigos postales correspondientes |
 
-**Importante:** Estos datos (codigos postales y direcciones) son informacion de naturaleza publica y **no constituyen datos personales**. La transmision se realiza exclusivamente via protocolo **HTTPS** (encriptado).
+**Importante:** Estos datos (códigos postales y direcciones) son información de naturaleza pública y **no constituyen datos personales**. La transmisión se realiza exclusivamente vía protocolo **HTTPS** (encriptado).
 
-### 2.4 Datos Recopilados Automaticamente
+### 2.4 Datos Recopilados Automáticamente
 
-La Aplicacion **NO recopila automaticamente** ningun tipo de dato, incluyendo:
+La Aplicación **NO recopila automáticamente** ningún tipo de dato, incluyendo:
 
-- Direccion IP (no registrada por la app; puede ser registrada por el servidor de la API ViaCEP segun su propia politica)
+- Dirección IP (no registrada por la app; puede ser registrada por el servidor de la API ViaCEP según su propia política)
 - Tipo de dispositivo o sistema operativo
 - Identificadores de dispositivo (IMEI, Android ID, etc.)
-- Datos de cookies o tecnologias de rastreo
-- Datos de diagnostico o reportes de errores
+- Datos de cookies o tecnologías de rastreo
+- Datos de diagnóstico o reportes de errores
 
 ---
 
-## 3. Como Utilizamos la Informacion
+## 3. Cómo Utilizamos la Información
 
-BuscaCep utiliza la informacion ingresada por el usuario **unicamente** para:
+BuscaCep utiliza la información ingresada por el usuario **únicamente** para:
 
-- **Consultar direcciones**: Enviar el codigo postal o direccion a la API ViaCEP y mostrar el resultado en pantalla
-- **Mostrar resultados**: Presentar los datos de direccion devueltos por la API al usuario
+- **Consultar direcciones**: Enviar el código postal o dirección a la API ViaCEP y mostrar el resultado en pantalla
+- **Mostrar resultados**: Presentar los datos de dirección devueltos por la API al usuario
 
-**NO utilizamos la informacion para:**
+**NO utilizamos la información para:**
 
 - Crear perfiles de usuario
 - Realizar publicidad dirigida
-- Enviar notificaciones push o correos electronicos
+- Enviar notificaciones push o correos electrónicos
 - Analizar comportamiento de uso
 - Comercializar o compartir datos con terceros
 - Entrenar modelos de inteligencia artificial
@@ -678,12 +678,12 @@ BuscaCep **NO almacena datos localmente** en el dispositivo del usuario. No util
 
 - Bases de datos locales (SQLite, Hive, Isar, etc.)
 - SharedPreferences o almacenamiento clave-valor
-- Cache en disco
+- Caché en disco
 - Archivos en el sistema de archivos del dispositivo
 
 ### 4.2 Datos en Memoria
 
-Los datos de busqueda y resultados se mantienen **exclusivamente en la memoria RAM** durante el uso activo de la Aplicacion. Al cerrar la app o limpiar los campos, **todos los datos se descartan inmediata y permanentemente**. Cambiar de pestaña de busqueda mantiene, solo en memoria, lo que se escribio.
+Los datos de búsqueda y resultados se mantienen **exclusivamente en la memoria RAM** durante el uso activo de la Aplicación. Al cerrar la app o limpiar los campos, **todos los datos se descartan inmediata y permanentemente**. Cambiar de pestaña de búsqueda mantiene, solo en memoria, lo que se escribió.
 
 ### 4.3 Almacenamiento en Servidores
 
@@ -699,13 +699,13 @@ BuscaCep **NO posee servidores propios** y **NO almacena datos en la nube**. No 
 
 ### 5.1 Servicios de Terceros Utilizados
 
-La Aplicacion utiliza **un unico servicio externo**:
+La Aplicación utiliza **un único servicio externo**:
 
 | Servicio | Proveedor | Finalidad | Datos Compartidos |
 |---|---|---|---|
-| API ViaCEP | viacep.com.br | Consulta de codigos postales brasileños | Codigo postal o direccion ingresada |
+| API ViaCEP | viacep.com.br | Consulta de códigos postales brasileños | Código postal o dirección ingresada |
 
-La API ViaCEP es un servicio **publico y gratuito** para consulta de codigos postales brasileños. BuscaCep es una aplicacion independiente, sin vinculo con Correios, IBGE ni ninguna entidad gubernamental. Recomendamos que el usuario consulte la politica de privacidad de ViaCEP en [https://viacep.com.br](https://viacep.com.br) para informacion sobre como manejan los datos recibidos.
+La API ViaCEP es un servicio **público y gratuito** para consulta de códigos postales brasileños. BuscaCep es una aplicación independiente, sin vínculo con Correios, IBGE ni ninguna entidad gubernamental. Recomendamos que el usuario consulte la política de privacidad de ViaCEP en [https://viacep.com.br](https://viacep.com.br) para información sobre cómo manejan los datos recibidos.
 
 ### 5.2 NO Compartimos Datos Con
 
@@ -722,22 +722,22 @@ La API ViaCEP es un servicio **publico y gratuito** para consulta de codigos pos
 
 ### 6.1 Permisos Solicitados
 
-BuscaCep solicita **unicamente el siguiente permiso**:
+BuscaCep solicita **únicamente el siguiente permiso**:
 
 | Permiso | Finalidad | Obligatorio |
 |---|---|---|
-| `INTERNET` | Realizar consultas a la API ViaCEP | Si |
+| `INTERNET` | Realizar consultas a la API ViaCEP | Sí |
 
 ### 6.2 Permisos NO Solicitados
 
-La Aplicacion **NO solicita y NO accede a**:
+La Aplicación **NO solicita y NO accede a**:
 
-- Ubicacion (GPS/red)
-- Camara
-- Microfono
+- Ubicación (GPS/red)
+- Cámara
+- Micrófono
 - Contactos
 - Almacenamiento externo (fotos, archivos)
-- Telefono (llamadas, IMEI)
+- Teléfono (llamadas, IMEI)
 - SMS
 - Calendario
 - Sensores corporales
@@ -747,96 +747,96 @@ La Aplicacion **NO solicita y NO accede a**:
 
 ## 7. Seguridad de los Datos
 
-Adoptamos las siguientes medidas para proteger la informacion transmitida:
+Adoptamos las siguientes medidas para proteger la información transmitida:
 
-- **Encriptacion en transito:** Todas las comunicaciones con la API ViaCEP se realizan via **HTTPS/TLS**, garantizando encriptacion de extremo a extremo de los datos transmitidos
-- **Sin almacenamiento persistente:** Como no almacenamos datos, no hay riesgo de filtracion de informacion almacenada
-- **Codigo minimalista:** La app utiliza solo las dependencias estrictamente necesarias para su funcionamiento, reduciendo la superficie de ataque
-- **Sin autenticacion:** Como no hay sistema de inicio de sesion, no hay credenciales que puedan ser comprometidas
+- **Encriptación en tránsito:** Todas las comunicaciones con la API ViaCEP se realizan vía **HTTPS/TLS**, garantizando encriptación de extremo a extremo de los datos transmitidos
+- **Sin almacenamiento persistente:** Como no almacenamos datos, no hay riesgo de filtración de información almacenada
+- **Código minimalista:** La app utiliza solo las dependencias estrictamente necesarias para su funcionamiento, reduciendo la superficie de ataque
+- **Sin autenticación:** Como no hay sistema de inicio de sesión, no hay credenciales que puedan ser comprometidas
 
 ---
 
 ## 8. Privacidad de los Niños
 
-BuscaCep **NO esta dirigido a niños menores de 13 años** y no recopila intencionalmente informacion de niños. Como la Aplicacion no recopila datos personales de ningun usuario, no hay riesgo de recopilacion inadvertida de datos de menores.
+BuscaCep **NO está dirigido a niños menores de 13 años** y no recopila intencionalmente información de niños. Como la Aplicación no recopila datos personales de ningún usuario, no hay riesgo de recopilación inadvertida de datos de menores.
 
-La Aplicacion cumple con:
+La Aplicación cumple con:
 - **COPPA** (Children's Online Privacy Protection Act)
-- **Articulo 14 de la LGPD** (proteccion de datos de niños y adolescentes)
+- **Artículo 14 de la LGPD** (protección de datos de niños y adolescentes)
 
 ---
 
 ## 9. Sus Derechos
 
-Aunque BuscaCep no recopila datos personales, reconocemos sus derechos conforme a la legislacion aplicable:
+Aunque BuscaCep no recopila datos personales, reconocemos sus derechos conforme a la legislación aplicable:
 
-### 9.1 Bajo la LGPD (Ley General de Proteccion de Datos - Brasil)
+### 9.1 Bajo la LGPD (Ley General de Protección de Datos - Brasil)
 
-- **Derecho de confirmacion y acceso:** Usted tiene derecho a confirmar que no procesamos sus datos personales
-- **Derecho de eliminacion:** No hay datos que eliminar, ya que ningun dato se almacena
-- **Derecho a la informacion:** Esta politica detalla todas las practicas de tratamiento de datos
+- **Derecho de confirmación y acceso:** Usted tiene derecho a confirmar que no procesamos sus datos personales
+- **Derecho de eliminación:** No hay datos que eliminar, ya que ningún dato se almacena
+- **Derecho a la información:** Esta política detalla todas las prácticas de tratamiento de datos
 
-### 9.2 Bajo el GDPR (Reglamento General de Proteccion de Datos - UE)
+### 9.2 Bajo el GDPR (Reglamento General de Protección de Datos - UE)
 
-- **Derecho de acceso:** Ningun dato personal es procesado
-- **Derecho al olvido:** No aplicable, ya que ningun dato es retenido
+- **Derecho de acceso:** Ningún dato personal es procesado
+- **Derecho al olvido:** No aplicable, ya que ningún dato es retenido
 - **Derecho a la portabilidad:** No aplicable
 
 ### 9.3 Bajo la CCPA (California Consumer Privacy Act - EE.UU.)
 
-- **Derecho a saber:** Esta politica informa que ningun dato personal es recopilado
-- **Derecho de eliminacion:** No aplicable
-- **Derecho a la no venta:** Ningun dato se vende a terceros
+- **Derecho a saber:** Esta política informa que ningún dato personal es recopilado
+- **Derecho de eliminación:** No aplicable
+- **Derecho a la no venta:** Ningún dato se vende a terceros
 
 ---
 
-## 10. Retencion y Eliminacion de Datos
+## 10. Retención y Eliminación de Datos
 
 | Aspecto | Detalle |
 |---|---|
-| **Periodo de retencion** | Cero. Los datos existen solo en memoria durante el uso |
-| **Eliminacion automatica** | Al cerrar la app, todos los datos se descartan |
-| **Eliminacion manual** | Al limpiar los campos, los datos se descartan |
-| **Desinstalacion** | Al desinstalar la app, ningun residuo de datos permanece en el dispositivo |
+| **Periodo de retención** | Cero. Los datos existen solo en memoria durante el uso |
+| **Eliminación automática** | Al cerrar la app, todos los datos se descartan |
+| **Eliminación manual** | Al limpiar los campos, los datos se descartan |
+| **Desinstalación** | Al desinstalar la app, ningún residuo de datos permanece en el dispositivo |
 
 ---
 
 ## 11. Enlaces Externos
 
-La Aplicacion contiene un enlace al sitio web del desarrollador ([www.leankar.dev](https://www.leankar.dev)). Al hacer clic en este enlace, sera redirigido a un sitio web externo que tiene su propia politica de privacidad. No nos responsabilizamos por las practicas de privacidad de sitios web externos.
+La Aplicación contiene enlaces al sitio web del desarrollador ([www.leankar.dev](https://www.leankar.dev)) y al sitio de la API ViaCEP ([viacep.com.br](https://viacep.com.br)). Al hacer clic en uno de ellos, será redirigido a un sitio web externo que tiene su propia política de privacidad. No nos responsabilizamos por las prácticas de privacidad de sitios web externos.
 
 ---
 
-## 12. Cambios en esta Politica de Privacidad
+## 12. Cambios en esta Política de Privacidad
 
-Podemos actualizar esta Politica de Privacidad periodicamente. Cuando realicemos cambios significativos:
+Podemos actualizar esta Política de Privacidad periódicamente. Cuando realicemos cambios significativos:
 
-- La fecha de "Ultima actualizacion" en la parte superior de este documento sera modificada
-- Los cambios entran en vigor inmediatamente despues de la publicacion
-- Recomendamos que revise esta politica periodicamente
+- La fecha de "Última actualización" en la parte superior de este documento será modificada
+- Los cambios entran en vigor inmediatamente después de la publicación
+- Recomendamos que revise esta política periódicamente
 
-El uso continuado de la Aplicacion despues de cualquier cambio constituye su aceptacion de la politica revisada.
+El uso continuado de la Aplicación después de cualquier cambio constituye su aceptación de la política revisada.
 
 ---
 
 ## 13. Cumplimiento con Google Play
 
-Esta politica fue elaborada en cumplimiento con los requisitos de **Google Play** para la publicacion de aplicaciones, incluyendo:
+Esta política fue elaborada en cumplimiento con los requisitos de **Google Play** para la publicación de aplicaciones, incluyendo:
 
-- **Seccion de Seguridad de Datos (Data Safety Section):** BuscaCep declara que no recopila ni comparte datos de usuario
-- **Politica de Datos del Usuario:** Cumplimos integramente con la politica de datos del usuario de Google Play
-- **Transparencia:** Todas las practicas de tratamiento de datos estan claramente descritas en este documento
-- **Encriptacion:** Los datos en transito estan encriptados via HTTPS
+- **Sección de Seguridad de Datos (Data Safety Section):** BuscaCep declara que no recopila ni comparte datos de usuario
+- **Política de Datos del Usuario:** Cumplimos íntegramente con la política de datos del usuario de Google Play
+- **Transparencia:** Todas las prácticas de tratamiento de datos están claramente descritas en este documento
+- **Encriptación:** Los datos en tránsito están encriptados vía HTTPS
 
-### Resumen para la seccion Data Safety de Google Play
+### Resumen para la sección Data Safety de Google Play
 
 | Pregunta Google Play | Respuesta |
 |---|---|
 | ¿La app recopila datos del usuario? | No |
 | ¿La app comparte datos con terceros? | No |
-| ¿Los datos estan encriptados en transito? | Si (HTTPS) |
-| ¿El usuario puede solicitar eliminacion de datos? | No aplicable (ningun dato almacenado) |
-| ¿La app sigue la Politica de Familias de Google Play? | Si |
+| ¿Los datos están encriptados en tránsito? | Sí (HTTPS) |
+| ¿El usuario puede solicitar eliminación de datos? | No aplicable (ningún dato almacenado) |
+| ¿La app sigue la Política de Familias de Google Play? | Sí |
 
 ---
 
@@ -844,18 +844,18 @@ Esta politica fue elaborada en cumplimiento con los requisitos de **Google Play*
 
 BuscaCep cumple con las siguientes leyes y regulaciones:
 
-- **LGPD** - Lei Geral de Protecao de Dados (Ley No. 13.709/2018 - Brasil)
+- **LGPD** - Lei Geral de Proteção de Dados (Ley No. 13.709/2018 - Brasil)
 - **GDPR** - General Data Protection Regulation (Reglamento UE 2016/679)
 - **CCPA** - California Consumer Privacy Act (EE.UU.)
 - **COPPA** - Children's Online Privacy Protection Act (EE.UU.)
 - **Marco Civil da Internet** (Ley No. 12.965/2014 - Brasil)
-- **Politicas de Google Play** para desarrolladores
+- **Políticas de Google Play** para desarrolladores
 
 ---
 
 ## 15. Contacto
 
-Si tiene preguntas, inquietudes o solicitudes relacionadas con esta Politica de Privacidad, contactenos:
+Si tiene preguntas, inquietudes o solicitudes relacionadas con esta Política de Privacidad, contáctenos:
 
 - **Sitio web:** [www.leankar.dev](https://www.leankar.dev)
 - **Desarrollador:** leankar.dev
@@ -864,4 +864,4 @@ Responderemos a su solicitud en el menor plazo posible.
 
 ---
 
-*Esta Politica de Privacidad se aplica exclusivamente a la aplicacion BuscaCep y no se extiende a otras aplicaciones, sitios web o servicios que puedan ser accedidos desde ella.*
+*Esta Política de Privacidad se aplica exclusivamente a la aplicación BuscaCep y no se extiende a otras aplicaciones, sitios web o servicios que puedan ser accedidos desde ella.*
