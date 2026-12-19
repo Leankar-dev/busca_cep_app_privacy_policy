@@ -13,13 +13,13 @@
 
 # Politica de Privacidade - BuscaCep
 
-**Ultima atualizacao:** 08 de fevereiro de 2026
+**Ultima atualizacao:** 19 de dezembro de 2026
 
 **Desenvolvedor:** leankar.dev
 **Contato:** [www.leankar.dev](https://www.leankar.dev)
 **Aplicativo:** BuscaCep
 **Pacote:** dev.leankar.buscaceplas
-**Versão:** 0.5.1
+**Versão:** 0.6.0
 
 ---
 
@@ -109,7 +109,7 @@ O BuscaCep **NAO armazena dados localmente** no dispositivo do usuario. Nao util
 
 ### 4.2 Dados em Memoria
 
-Os dados de busca e resultados sao mantidos **exclusivamente na memoria RAM** durante o uso ativo do Aplicativo. Ao fechar o app, trocar de aba de busca ou limpar os campos, **todos os dados sao descartados imediata e permanentemente**.
+Os dados de busca e resultados sao mantidos **exclusivamente na memoria RAM** durante o uso ativo do Aplicativo. Ao fechar o app ou limpar os campos, **todos os dados sao descartados imediata e permanentemente**. Trocar de aba de busca mantem, somente em memoria, o que foi digitado.
 
 ### 4.3 Armazenamento em Servidores
 
@@ -131,7 +131,7 @@ O Aplicativo utiliza **um unico servico externo**:
 |---|---|---|---|
 | API ViaCEP | viacep.com.br | Consulta de CEPs brasileiros | CEP ou endereco digitado |
 
-A API ViaCEP e um servico **publico e gratuito** do governo brasileiro para consulta de codigos postais. Recomendamos que o usuario consulte a politica de privacidade do ViaCEP em [https://viacep.com.br](https://viacep.com.br) para informacoes sobre como eles tratam os dados recebidos.
+A API ViaCEP e um servico **publico e gratuito** para consulta de codigos postais. O BuscaCep e um aplicativo independente, sem vinculo com os Correios, o IBGE ou qualquer entidade governamental. Recomendamos que o usuario consulte a politica de privacidade do ViaCEP em [https://viacep.com.br](https://viacep.com.br) para informacoes sobre como eles tratam os dados recebidos.
 
 ### 5.2 Nao Compartilhamos Dados Com
 
@@ -222,7 +222,7 @@ Mesmo que o BuscaCep nao colete dados pessoais, reconhecemos seus direitos confo
 |---|---|
 | **Periodo de retencao** | Zero. Dados existem apenas em memoria durante o uso |
 | **Exclusao automatica** | Ao fechar o app, todos os dados sao descartados |
-| **Exclusao manual** | Ao limpar campos ou trocar abas, os dados sao descartados |
+| **Exclusao manual** | Ao limpar os campos, os dados sao descartados |
 | **Desinstalacao** | Ao desinstalar o app, nenhum residuo de dados permanece no dispositivo |
 
 ---
@@ -300,13 +300,13 @@ Responderemos a sua solicitacao no menor prazo possivel.
 
 # Privacy Policy - BuscaCep
 
-**Last updated:** February 8, 2026
+**Last updated:** December 19, 2026
 
 **Developer:** leankar.dev
 **Contact:** [www.leankar.dev](https://www.leankar.dev)
 **Application:** BuscaCep
 **Package:** dev.leankar.buscaceplas
-**Version:** 0.5.1
+**Version:** 0.6.0
 
 ---
 
@@ -396,7 +396,7 @@ BuscaCep **does NOT store data locally** on the user's device. We do not use:
 
 ### 4.2 In-Memory Data
 
-Search data and results are kept **exclusively in RAM** during active use of the Application. When closing the app, switching search tabs, or clearing fields, **all data is immediately and permanently discarded**.
+Search data and results are kept **exclusively in RAM** during active use of the Application. When closing the app or clearing fields, **all data is immediately and permanently discarded**. Switching search tabs keeps what was typed, in memory only.
 
 ### 4.3 Server Storage
 
@@ -418,7 +418,7 @@ The Application uses **a single external service**:
 |---|---|---|---|
 | ViaCEP API | viacep.com.br | Brazilian postal code queries | Entered postal code or address |
 
-The ViaCEP API is a **free and public** Brazilian government service for postal code queries. We recommend that users consult the ViaCEP privacy policy at [https://viacep.com.br](https://viacep.com.br) for information on how they handle received data.
+The ViaCEP API is a **free and public** service for Brazilian postal code queries. BuscaCep is an independent application, with no affiliation with Correios, IBGE, or any government entity. We recommend that users consult the ViaCEP privacy policy at [https://viacep.com.br](https://viacep.com.br) for information on how they handle received data.
 
 ### 5.2 We Do NOT Share Data With
 
@@ -509,7 +509,7 @@ Even though BuscaCep does not collect personal data, we recognize your rights un
 |---|---|
 | **Retention period** | Zero. Data exists only in memory during use |
 | **Automatic deletion** | When closing the app, all data is discarded |
-| **Manual deletion** | When clearing fields or switching tabs, data is discarded |
+| **Manual deletion** | When clearing fields, data is discarded |
 | **Uninstallation** | When uninstalling the app, no data residue remains on the device |
 
 ---
@@ -587,13 +587,13 @@ We will respond to your request as soon as possible.
 
 # Politica de Privacidad - BuscaCep
 
-**Ultima actualizacion:** 8 de febrero de 2026
+**Ultima actualizacion:** 19 de diciembre de 2026
 
 **Desarrollador:** leankar.dev
 **Contacto:** [www.leankar.dev](https://www.leankar.dev)
 **Aplicacion:** BuscaCep
 **Paquete:** dev.leankar.buscaceplas
-**Versión:** 0.5.1
+**Versión:** 0.6.0
 
 ---
 
@@ -683,7 +683,7 @@ BuscaCep **NO almacena datos localmente** en el dispositivo del usuario. No util
 
 ### 4.2 Datos en Memoria
 
-Los datos de busqueda y resultados se mantienen **exclusivamente en la memoria RAM** durante el uso activo de la Aplicacion. Al cerrar la app, cambiar de pestaña de busqueda o limpiar los campos, **todos los datos se descartan inmediata y permanentemente**.
+Los datos de busqueda y resultados se mantienen **exclusivamente en la memoria RAM** durante el uso activo de la Aplicacion. Al cerrar la app o limpiar los campos, **todos los datos se descartan inmediata y permanentemente**. Cambiar de pestaña de busqueda mantiene, solo en memoria, lo que se escribio.
 
 ### 4.3 Almacenamiento en Servidores
 
@@ -705,7 +705,7 @@ La Aplicacion utiliza **un unico servicio externo**:
 |---|---|---|---|
 | API ViaCEP | viacep.com.br | Consulta de codigos postales brasileños | Codigo postal o direccion ingresada |
 
-La API ViaCEP es un servicio **publico y gratuito** del gobierno brasileño para consulta de codigos postales. Recomendamos que el usuario consulte la politica de privacidad de ViaCEP en [https://viacep.com.br](https://viacep.com.br) para informacion sobre como manejan los datos recibidos.
+La API ViaCEP es un servicio **publico y gratuito** para consulta de codigos postales brasileños. BuscaCep es una aplicacion independiente, sin vinculo con Correios, IBGE ni ninguna entidad gubernamental. Recomendamos que el usuario consulte la politica de privacidad de ViaCEP en [https://viacep.com.br](https://viacep.com.br) para informacion sobre como manejan los datos recibidos.
 
 ### 5.2 NO Compartimos Datos Con
 
@@ -796,7 +796,7 @@ Aunque BuscaCep no recopila datos personales, reconocemos sus derechos conforme 
 |---|---|
 | **Periodo de retencion** | Cero. Los datos existen solo en memoria durante el uso |
 | **Eliminacion automatica** | Al cerrar la app, todos los datos se descartan |
-| **Eliminacion manual** | Al limpiar campos o cambiar pestañas, los datos se descartan |
+| **Eliminacion manual** | Al limpiar los campos, los datos se descartan |
 | **Desinstalacion** | Al desinstalar la app, ningun residuo de datos permanece en el dispositivo |
 
 ---
