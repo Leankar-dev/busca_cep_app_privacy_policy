@@ -175,7 +175,7 @@ O Aplicativo **NÃO solicita e NÃO acessa**:
 
 Adotamos as seguintes medidas para proteger as informações transmitidas:
 
-- **Criptografia em trânsito:** Todas as comunicações com a API ViaCEP são realizadas via **HTTPS/TLS**, garantindo criptografia ponta-a-ponta dos dados transmitidos
+- **Criptografia em trânsito:** Todas as comunicações com a API ViaCEP são realizadas via **HTTPS/TLS**, o que criptografa os dados no caminho entre o aparelho e o servidor do ViaCEP
 - **Nenhum armazenamento persistente:** Como não armazenamos dados, não há risco de vazamento de informações armazenadas
 - **Código minimalista:** O app utiliza apenas as dependências estritamente necessárias para seu funcionamento, reduzindo a superfície de ataque
 - **Sem autenticação:** Como não há sistema de login, não há credenciais que possam ser comprometidas
@@ -462,7 +462,7 @@ The Application **does NOT request and does NOT access**:
 
 We adopt the following measures to protect transmitted information:
 
-- **Encryption in transit:** All communications with the ViaCEP API are made via **HTTPS/TLS**, ensuring end-to-end encryption of transmitted data
+- **Encryption in transit:** All communications with the ViaCEP API are made via **HTTPS/TLS**, which encrypts the data on its way between the device and the ViaCEP server
 - **No persistent storage:** Since we do not store data, there is no risk of stored information leakage
 - **Minimalist code:** The app uses only the strictly necessary dependencies for its operation, reducing the attack surface
 - **No authentication:** Since there is no login system, there are no credentials that can be compromised
@@ -749,7 +749,7 @@ La Aplicación **NO solicita y NO accede a**:
 
 Adoptamos las siguientes medidas para proteger la información transmitida:
 
-- **Encriptación en tránsito:** Todas las comunicaciones con la API ViaCEP se realizan vía **HTTPS/TLS**, garantizando encriptación de extremo a extremo de los datos transmitidos
+- **Encriptación en tránsito:** Todas las comunicaciones con la API ViaCEP se realizan vía **HTTPS/TLS**, lo que cifra los datos en el trayecto entre el dispositivo y el servidor de ViaCEP
 - **Sin almacenamiento persistente:** Como no almacenamos datos, no hay riesgo de filtración de información almacenada
 - **Código minimalista:** La app utiliza solo las dependencias estrictamente necesarias para su funcionamiento, reduciendo la superficie de ataque
 - **Sin autenticación:** Como no hay sistema de inicio de sesión, no hay credenciales que puedan ser comprometidas
